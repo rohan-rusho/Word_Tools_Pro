@@ -1,0 +1,156 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_background">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/titleCaseConverter"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Text Case Converter"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="40dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Input Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/inputCardCaseConverter"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:layout_marginEnd="22dp"
+        android:layout_marginTop="28dp"
+        app:cardCornerRadius="32dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardElevation="6dp"
+        app:layout_constraintTop_toBottomOf="@id/titleCaseConverter"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Enter Text"
+                android:textSize="16sp"
+                android:textColor="#C2185B"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+            <EditText
+                android:id="@+id/inputTextCase"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Type your text here"
+                android:background="@drawable/rounded_input"
+                android:textSize="15sp"
+                android:textColor="#333333"
+                android:layout_marginBottom="12dp"
+                android:padding="10dp"/>
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnConvertCase"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="CONVERT"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/blue_gradient"
+                android:textSize="18sp"
+                android:layout_marginTop="14dp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Result Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/resultCardCaseConverter"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:layout_marginStart="22dp"
+        android:layout_marginEnd="22dp"
+        app:cardCornerRadius="24dp"
+        app:cardBackgroundColor="#E3F2FD"
+        app:layout_constraintTop_toBottomOf="@id/inputCardCaseConverter"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:gravity="center_horizontal">
+            <TextView
+                android:id="@+id/textResultUpper"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="UPPER:"
+                android:textColor="#C2185B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+            <TextView
+                android:id="@+id/textResultLower"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="lower:"
+                android:textColor="#C2185B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+            <TextView
+                android:id="@+id/textResultTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Title:"
+                android:textColor="#C2185B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="18dp"/>
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnCopyCase"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="COPY"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/copy"
+                android:textSize="18sp"
+                android:layout_marginBottom="10dp"
+                android:visibility="gone"/>
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnShareCase"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="SHARE"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/share"
+                android:textSize="18sp"
+                android:layout_marginBottom="10dp"
+                android:visibility="gone"/>
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnResetCase"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="RESET"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/reset"
+                android:textSize="18sp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>
